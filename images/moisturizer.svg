@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="GlowKind Hydrating Gel-Cream Moisturizer 50 g jar illustration">
+  <defs>
+    <linearGradient id="bgSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6F7FF"/>
+      <stop offset="100%" stop-color="#CBEFFF"/>
+    </linearGradient>
+    <linearGradient id="jarBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="lidCream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="28" fill="url(#bgSky)"/>
+
+  <!-- Decorative clouds/droplets -->
+  <circle cx="96" cy="112" r="38" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="308" cy="274" r="46" fill="#BAE6FD" opacity="0.6"/>
+  <path d="M306 96 C318 114, 322 126, 306 134 C290 126, 294 114, 306 96 Z" fill="#38BDF8" opacity="0.75"/>
+  <path d="M96 254 C104 268, 108 276, 96 282 C84 276, 88 268, 96 254 Z" fill="#5EEAD4" opacity="0.8"/>
+
+  <!-- Floor shadow -->
+  <ellipse cx="200" cy="336" rx="96" ry="15" fill="#0369A1" opacity="0.15"/>
+
+  <!-- Jar body -->
+  <rect x="104" y="164" width="192" height="162" rx="34" fill="url(#jarBlue)"/>
+  <!-- Inner frosted depth -->
+  <rect x="116" y="174" width="16" height="138" rx="8" fill="#FFFFFF" opacity="0.32"/>
+
+  <!-- Screw lid -->
+  <rect x="114" y="114" width="172" height="54" rx="18" fill="url(#lidCream)"/>
+  <rect x="114" y="156" width="172" height="8" fill="#CBD5E1"/>
+  <rect x="132" y="124" width="60" height="10" rx="5" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Jar Label -->
+  <rect x="128" y="188" width="144" height="114" rx="18" fill="#FFFFFF" opacity="0.96"/>
+  <circle cx="200" cy="211" r="10" fill="#BAE6FD"/>
+  <path d="M200 204 C205 210, 206 215, 200 218 C194 215, 195 210, 200 204 Z" fill="#0284C7"/>
+  <text x="200" y="236" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">GlowKind</text>
+  <text x="200" y="254" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#0284C7">MOISTURIZER</text>
+  <rect x="156" y="263" width="88" height="3" rx="1.5" fill="#BAE6FD"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">HA · Ceramides · Shea Butter</text>
+  <text x="200" y="294" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#334155">50 g</text>
+</svg>

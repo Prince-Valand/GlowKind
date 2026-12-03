@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowKind | Joyful Daily Skincare Catalogue</title>
+  <meta
+    name="description"
+    content="Explore GlowKind's joyful, gentle skincare essentials—foaming gel face wash, SPF 50 PA++++ sunscreen, and hydrating gel-cream moisturizer crafted for everyday glow."
+  />
+  <meta
+    name="keywords"
+    content="GlowKind, skincare catalogue, gentle face wash, SPF 50 sunscreen, hydrating moisturizer, clean skincare"
+  />
+  <meta name="theme-color" content="#FF7B6B" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="GlowKind | Joyful Daily Skincare Catalogue" />
+  <meta
+    property="og:description"
+    content="Bright, gentle skincare staples made with skin-loving ingredients for every skin type."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FFD166'/%3E%3Cpath d='M32 16c9 6 12 16 0 32-12-16-9-26 0-32z' fill='%23FF7B6B'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Poppins (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#products">Skip to products</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand-logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <circle cx="18" cy="18" r="17" fill="#FFD166" />
+            <path d="M18 8C23.5 12.5 24.5 21 18 28C11.5 21 12.5 12.5 18 8Z" fill="#FF7B6B" />
+            <circle cx="18" cy="17" r="3" fill="#FFFDF7" />
+          </svg>
+        </span>
+        <span class="logo-text">Glow<span>Kind</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-blobs" aria-hidden="true">
+        <span class="blob blob-yellow"></span>
+        <span class="blob blob-mint"></span>
+        <span class="blob blob-sky"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content fade-in">
+          <span class="eyebrow-badge">Kind Formulas · Everyday Radiance</span>
+          <h1 class="hero-title">
+            Bright, joyful skincare made to love your skin back.
+          </h1>
+          <p class="hero-tagline">
+            Thoughtfully crafted daily essentials with calming botanicals, proven actives,
+            and zero fuss—gentle enough for every skin type.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Shop Our Products</a>
+            <a href="#about" class="btn btn-secondary">Why GlowKind</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Brand highlights">
+            <li><span class="dot dot-mint" aria-hidden="true"></span> Dermatologist Tested</li>
+            <li><span class="dot dot-coral" aria-hidden="true"></span> 100% Cruelty-Free</li>
+            <li><span class="dot dot-sky" aria-hidden="true"></span> All Skin Types</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual fade-in">
+          <div class="hero-image-card">
+            <img
+              src="images/hero-illustration.svg"
+              alt="GlowKind skincare trio: Gentle Gel Face Wash, Daily Dew Sunscreen, and Cloud Barrier Moisturizer"
+              width="600"
+              height="480"
+            />
+            <div class="floating-pill pill-top">
+              <span aria-hidden="true">☀️</span> SPF 50 PA++++
+            </div>
+            <div class="floating-pill pill-bottom">
+              <span aria-hidden="true">🌿</span> Plant-Powered Glow
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Catalogue Section -->
+    <section class="products-section section" id="products" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-tag">Our Catalogue</span>
+          <h2 id="products-heading" class="section-title">Daily Skincare Essentials</h2>
+          <p class="section-subtitle">
+            Three simple steps—cleanse, protect, and hydrate—each color-coded for a cheerful routine.
+          </p>
+        </div>
+
+        <!-- Search & Category Filter Controls -->
+        <div class="catalogue-controls fade-in" role="region" aria-label="Search and filter products">
+          <div class="search-box">
+            <svg
+              class="search-icon"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <line x1="20" y1="20" x2="16.65" y2="16.65" />
+            </svg>
+            <label for="search-input" class="sr-only">Search products</label>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search by product, ingredient (e.g. Hyaluronic acid), or skin type..."
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              id="clear-search"
+              class="clear-search"
+              aria-label="Clear search"
+              hidden
+            >
+              &times;
+            </button>
+          </div>
+
+          <div
+            class="category-filters"
+            id="category-filters"
+            role="group"
+            aria-label="Filter by category"
+          >
+            <!-- Category pills populated dynamically by script.js -->
+          </div>
+        </div>
+
+        <p class="results-summary" id="results-summary" aria-live="polite"></p>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid">
+          <!-- Product cards rendered dynamically by script.js -->
+        </div>
+
+        <!-- Empty Search/Filter State -->
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">No matching products found</p>
+          <p class="empty-text">
+            Try searching another ingredient or reset your filters to view the full collection.
+          </p>
+          <button type="button" class="btn btn-primary" id="reset-filters-btn">
+            Show All Products
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-tag">Our Philosophy</span>
+          <h2 id="about-heading" class="section-title">Skincare That Feels Like Sunshine</h2>
+          <p class="section-subtitle">
+            At GlowKind, we believe caring for your skin should be simple, transparent, and genuinely enjoyable.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card card-mint fade-in">
+            <div class="about-icon" aria-hidden="true">🌿</div>
+            <h3>Clean, Kind Ingredients</h3>
+            <p>
+              Gentle botanicals paired with clinically loved actives like Niacinamide, Ceramides, and Vitamin C.
+            </p>
+          </article>
+
+          <article class="about-card card-yellow fade-in">
+            <div class="about-icon" aria-hidden="true">☀️</div>
+            <h3>Made for Indian Weather</h3>
+            <p>
+              Breathable, non-greasy textures designed to stay light and fresh even in heat and humidity.
+            </p>
+          </article>
+
+          <article class="about-card card-coral fade-in">
+            <div class="about-icon" aria-hidden="true">🐰</div>
+            <h3>Always Cruelty-Free</h3>
+            <p>
+              Never tested on animals and free from harsh drying sulfates, parabens, and unnecessary fillers.
+            </p>
+          </article>
+
+          <article class="about-card card-sky fade-in">
+            <div class="about-icon" aria-hidden="true">💧</div>
+            <h3>Barrier-First Care</h3>
+            <p>
+              Every formula respects your natural moisture barrier so your skin stays calm, bouncy, and balanced.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact Section -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+              <circle cx="18" cy="18" r="17" fill="#FFD166" />
+              <path d="M18 8C23.5 12.5 24.5 21 18 28C11.5 21 12.5 12.5 18 8Z" fill="#FF7B6B" />
+              <circle cx="18" cy="17" r="3" fill="#FFFDF7" />
+            </svg>
+          </span>
+          <span class="logo-text">Glow<span>Kind</span></span>
+        </a>
+        <p class="footer-description">
+          Cheerful, barrier-friendly skincare essentials crafted for healthy everyday glow.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3 class="footer-heading">Contact Us</h3>
+        <ul class="footer-list">
+          <li><a href="mailto:hello@glowkind.in">hello@glowkind.in</a></li>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li>Bengaluru, India · Mon–Sat, 10 AM – 6 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3 class="footer-heading">Follow GlowKind</h3>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#contact" class="social-link" aria-label="GlowKind on Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="GlowKind on X (Twitter)" title="X / Twitter">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l16 16M20 4L4 20" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="GlowKind on YouTube" title="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="5" width="20" height="14" rx="4" />
+              <polygon points="10 9 16 12 10 15" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="GlowKind on LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <line x1="8" y1="11" x2="8" y2="16" />
+              <circle cx="8" cy="8" r="0.8" fill="currentColor" />
+              <path d="M12 16v-5m0 2a2.5 2.5 0 0 1 5 0v3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> GlowKind Skincare. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Product Details Modal -->
+  <div
+    class="modal-overlay"
+    id="product-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" id="modal-dialog">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+        aria-label="Close product details"
+      >
+        &times;
+      </button>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Modal details injected dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

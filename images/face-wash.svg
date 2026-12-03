@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="GlowKind Gentle Foaming Gel Face Wash 100 ml bottle illustration">
+  <defs>
+    <linearGradient id="bgMint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6FFF5"/>
+      <stop offset="100%" stop-color="#C8F7E5"/>
+    </linearGradient>
+    <linearGradient id="bottleMint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38D399"/>
+      <stop offset="55%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#2BB884"/>
+    </linearGradient>
+    <linearGradient id="pumpWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="28" fill="url(#bgMint)"/>
+
+  <!-- Decorative background circles -->
+  <circle cx="88" cy="95" r="44" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="318" cy="296" r="54" fill="#A7F3D0" opacity="0.6"/>
+  <circle cx="312" cy="84" r="18" fill="#FFD166" opacity="0.85"/>
+
+  <!-- Botanical leaves -->
+  <path d="M112 285 C72 260, 66 205, 108 188 C126 220, 128 258, 112 285 Z" fill="#34D399" opacity="0.85"/>
+  <path d="M108 188 C108 225, 110 255, 112 285" stroke="#FFFFFF" stroke-width="2.5" fill="none" opacity="0.7"/>
+  <path d="M294 275 C330 252, 336 208, 298 192 C282 222, 280 252, 294 275 Z" fill="#10B981" opacity="0.75"/>
+
+  <!-- Floor shadow -->
+  <ellipse cx="200" cy="342" rx="82" ry="14" fill="#0F766E" opacity="0.14"/>
+
+  <!-- Pump nozzle -->
+  <path d="M188 64 H238 C246 64 252 70 252 76 V82 H214 V88 H188 Z" fill="url(#pumpWhite)"/>
+  <rect x="190" y="86" width="20" height="16" rx="3" fill="#CBD5E1"/>
+  <!-- Neck collar -->
+  <rect x="174" y="102" width="52" height="22" rx="6" fill="#FFFFFF"/>
+  <rect x="174" y="114" width="52" height="5" fill="#E2E8F0"/>
+
+  <!-- Bottle body -->
+  <rect x="136" y="122" width="128" height="214" rx="34" fill="url(#bottleMint)"/>
+  <!-- Glass highlight -->
+  <rect x="150" y="138" width="14" height="180" rx="7" fill="#FFFFFF" opacity="0.32"/>
+
+  <!-- Label -->
+  <rect x="148" y="164" width="104" height="130" rx="16" fill="#FFFFFF" opacity="0.96"/>
+  <circle cx="200" cy="190" r="13" fill="#FFD166"/>
+  <path d="M200 183 C206 187, 206 194, 200 198 C194 194, 194 187, 200 183 Z" fill="#10B981"/>
+  <text x="200" y="220" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">GlowKind</text>
+  <text x="200" y="240" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#059669">FACE WASH</text>
+  <rect x="168" y="250" width="64" height="3" rx="1.5" fill="#A7F3D0"/>
+  <text x="200" y="268" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Aloe · Vit C · Green Tea</text>
+  <text x="200" y="283" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#334155">100 ml</text>
+
+  <!-- Floating bubbles -->
+  <circle cx="282" cy="138" r="10" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="300" cy="158" r="6" fill="#FFFFFF" opacity="0.75"/>
+  <circle cx="116" cy="144" r="8" fill="#FFFFFF" opacity="0.8"/>
+</svg>

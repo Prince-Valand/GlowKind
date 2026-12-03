@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="GlowKind SPF 50 PA++++ Sunscreen 50 g tube illustration">
+  <defs>
+    <linearGradient id="bgSun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8DB"/>
+      <stop offset="100%" stop-color="#FFE4B5"/>
+    </linearGradient>
+    <linearGradient id="tubeYellow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB703"/>
+      <stop offset="50%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="28" fill="url(#bgSun)"/>
+
+  <!-- Cheerful sun motif -->
+  <circle cx="304" cy="96" r="34" fill="#FF7B6B" opacity="0.22"/>
+  <circle cx="304" cy="96" r="22" fill="#FFD166"/>
+  <g stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" opacity="0.75">
+    <line x1="304" y1="60" x2="304" y2="50"/>
+    <line x1="304" y1="132" x2="304" y2="142"/>
+    <line x1="268" y1="96" x2="258" y2="96"/>
+    <line x1="340" y1="96" x2="350" y2="96"/>
+    <line x1="278" y1="70" x2="271" y2="63"/>
+    <line x1="330" y1="122" x2="337" y2="129"/>
+  </g>
+  <circle cx="90" cy="288" r="46" fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- Floor shadow -->
+  <ellipse cx="200" cy="344" rx="76" ry="13" fill="#B45309" opacity="0.16"/>
+
+  <!-- Crimp top -->
+  <rect x="128" y="66" width="144" height="20" rx="4" fill="#F59E0B"/>
+  <line x1="136" y1="76" x2="264" y2="76" stroke="#FFFBEB" stroke-width="2" stroke-dasharray="6 5" opacity="0.8"/>
+
+  <!-- Tube body -->
+  <path d="M128 84 H272 L254 294 C253 302 246 308 238 308 H162 C154 308 147 302 146 294 Z" fill="url(#tubeYellow)"/>
+  <!-- Shine stripe -->
+  <path d="M144 96 H158 L168 294 H156 Z" fill="#FFFFFF" opacity="0.34"/>
+
+  <!-- Flip cap at bottom -->
+  <rect x="166" y="306" width="68" height="32" rx="8" fill="#FFFFFF"/>
+  <rect x="166" y="318" width="68" height="4" fill="#E2E8F0"/>
+
+  <!-- Tube Label -->
+  <rect x="148" y="118" width="104" height="152" rx="16" fill="#FFFFFF" opacity="0.96"/>
+  <rect x="166" y="132" width="68" height="22" rx="11" fill="#FF7B6B"/>
+  <text x="200" y="147" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">SPF 50 PA++++</text>
+
+  <text x="200" y="182" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">GlowKind</text>
+  <text x="200" y="202" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#D97706">SUNSCREEN</text>
+  <rect x="168" y="212" width="64" height="3" rx="1.5" fill="#FDE68A"/>
+  <text x="200" y="232" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Zinc · Niacinamide · HA</text>
+  <text x="200" y="252" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#334155">50 g</text>
+
+  <!-- Coral sparkle accent -->
+  <path d="M98 134 L103 146 L115 151 L103 156 L98 168 L93 156 L81 151 L93 146 Z" fill="#FF7B6B" opacity="0.8"/>
+</svg>

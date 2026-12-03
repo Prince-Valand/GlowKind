@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="GlowKind skincare collection featuring Face Wash, Sunscreen, and Moisturizer">
+  <defs>
+    <linearGradient id="heroCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="50%" stop-color="#FFEAE5"/>
+      <stop offset="100%" stop-color="#E3F8FF"/>
+    </linearGradient>
+    <linearGradient id="mintCyl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="sunTube" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB703"/>
+      <stop offset="100%" stop-color="#FFD166"/>
+    </linearGradient>
+    <linearGradient id="skyJar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft organic backdrop -->
+  <rect width="600" height="480" rx="36" fill="url(#heroCardBg)"/>
+  <circle cx="115" cy="105" r="65" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="485" cy="115" r="46" fill="#FFD166" opacity="0.35"/>
+  <circle cx="490" cy="365" r="70" fill="#A7F3D0" opacity="0.35"/>
+
+  <!-- Pastel podium -->
+  <rect x="64" y="352" width="472" height="58" rx="29" fill="#FFFFFF" opacity="0.88"/>
+  <ellipse cx="168" cy="364" rx="54" ry="9" fill="#0F766E" opacity="0.12"/>
+  <ellipse cx="300" cy="364" rx="56" ry="9" fill="#B45309" opacity="0.14"/>
+  <ellipse cx="432" cy="364" rx="58" ry="9" fill="#0369A1" opacity="0.14"/>
+
+  <!-- 1. Left: Face Wash Pump Bottle -->
+  <g transform="translate(108, 126)">
+    <path d="M52 14 H86 C92 14 96 18 96 22 V26 H68 V32 H52 Z" fill="#FFFFFF"/>
+    <rect x="42" y="34" width="36" height="16" rx="5" fill="#E2E8F0"/>
+    <rect x="16" y="48" width="88" height="186" rx="24" fill="url(#mintCyl)"/>
+    <rect x="26" y="60" width="10" height="160" rx="5" fill="#FFFFFF" opacity="0.3"/>
+    <rect x="24" y="84" width="72" height="96" rx="12" fill="#FFFFFF" opacity="0.96"/>
+    <text x="60" y="118" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">GlowKind</text>
+    <text x="60" y="136" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#059669">CLEANSER</text>
+    <rect x="38" y="144" width="44" height="3" rx="1.5" fill="#A7F3D0"/>
+    <text x="60" y="164" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">100 ml</text>
+  </g>
+
+  <!-- 2. Center: Sunscreen Tube -->
+  <g transform="translate(232, 92)">
+    <rect x="18" y="14" width="100" height="16" rx="4" fill="#F59E0B"/>
+    <path d="M18 28 H118 L106 232 C105 238 100 242 94 242 H42 C36 242 31 238 30 232 Z" fill="url(#sunTube)"/>
+    <rect x="44" y="242" width="48" height="26" rx="7" fill="#FFFFFF"/>
+    <rect x="30" y="60" width="76" height="136" rx="14" fill="#FFFFFF" opacity="0.96"/>
+    <rect x="40" y="72" width="56" height="18" rx="9" fill="#FF7B6B"/>
+    <text x="68" y="84" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">SPF 50 PA++++</text>
+    <text x="68" y="114" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">GlowKind</text>
+    <text x="68" y="132" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#D97706">SUNSCREEN</text>
+    <rect x="44" y="142" width="48" height="3" rx="1.5" fill="#FDE68A"/>
+    <text x="68" y="164" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">50 g</text>
+  </g>
+
+  <!-- 3. Right: Moisturizer Jar -->
+  <g transform="translate(362, 206)">
+    <rect x="16" y="10" width="108" height="36" rx="12" fill="#FFFFFF"/>
+    <rect x="16" y="40" width="108" height="6" fill="#CBD5E1"/>
+    <rect x="10" y="44" width="120" height="110" rx="24" fill="url(#skyJar)"/>
+    <rect x="18" y="54" width="10" height="90" rx="5" fill="#FFFFFF" opacity="0.3"/>
+    <rect x="26" y="62" width="88" height="72" rx="12" fill="#FFFFFF" opacity="0.96"/>
+    <text x="70" y="90" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">GlowKind</text>
+    <text x="70" y="106" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#0284C7">MOISTURIZER</text>
+    <text x="70" y="122" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" fill="#64748B">50 g</text>
+  </g>
+
+  <!-- Playful sparkles & leaves -->
+  <path d="M84 220 L89 232 L101 237 L89 242 L84 254 L79 242 L67 237 L79 232 Z" fill="#FF7B6B"/>
+  <path d="M510 170 L514 180 L524 184 L514 188 L510 198 L506 188 L496 184 L506 180 Z" fill="#38BDF8"/>
+  <circle cx="212" cy="96" r="10" fill="#34D399" opacity="0.8"/>
+  <circle cx="384" cy="112" r="8" fill="#FF7B6B" opacity="0.75"/>
+</svg>
